@@ -12,7 +12,7 @@
   <br><br>
 
   <p>
-    <a href="https://tansys.my.id/"><img src="https://img.shields.io/badge/Portfolio-0a0e27?style=for-the-badge&logo=react&logoColor=A78BFA" alt="Portfolio" /></a>
+    <a href="https://itsxianzhing.tech/"><img src="https://img.shields.io/badge/Portfolio-0a0e27?style=for-the-badge&logo=react&logoColor=A78BFA" alt="Portfolio" /></a>
     <a href="https://www.linkedin.com/in/fathan-mulyasa-h-599470371/"><img src="https://img.shields.io/badge/LinkedIn-0a0e27?style=for-the-badge&logo=linkedin&logoColor=A78BFA" alt="LinkedIn" /></a>
     <a href="mailto:hello@tansys.my.id"><img src="https://img.shields.io/badge/Email-0a0e27?style=for-the-badge&logo=gmail&logoColor=C4B5FD" alt="Email" /></a>
     <a href="https://github.com/itsxianzhing"><img src="https://hits.sh/github.com/itsxianzhing.svg?style=for-the-badge&label=PROFILE%20VIEWS&color=4c3a8a&labelColor=0d1117" alt="Profile views" /></a>
